@@ -3,9 +3,13 @@
 **Returns**: the street number contained within, represented as a string
 
 This code block is used often enough to warrant its own method. It should only be used with a street, not a complete address. That is:  
+
     123 Baseball Way, Somewhere, NY, 123456  
+
 should be  
+
     123 Baseball Way  
+
 We have this kind of setup with ABBYY Flexicapture due to how we import information into our proprietary database system. It should work on either of the two above examples, but I suggest using it with just streets lest someone provide the correct info out of order on the Acord sheet. Honestly, that's the motivation for most of these methods.
 
 ```csharp
