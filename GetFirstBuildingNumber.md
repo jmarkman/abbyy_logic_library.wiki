@@ -4,7 +4,7 @@
 
 This code block is used often enough to warrant its own method. It should only be used with a street, not a complete address. That is:  
 
-    123 Baseball Way, Somewhere, NY, 123456  
+    123 Baseball Way, Somewhere, NY, 12345  
 
 should be  
 
