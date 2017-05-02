@@ -1,6 +1,6 @@
 ## GetFirstBuildingNumber(string userInputStreet)
-**Parameter**: _userInputStreet_, a string representation of the street
-**Returns**: the street number contained within, represented as a string
+**Parameter**: _userInputStreet_, a string representation of the street  
+**Returns**: the street number contained within, represented as a string  
 
 This code block is used often enough to warrant its own method. It should only be used with a street, not a complete address. That is:  
 
