@@ -2,4 +2,15 @@ The abbyy_logic_library is an easy to understand, easy to use library for my wor
 
 All of the methods provided are static, and are accessed with WKFCLogic.[method]
 
-Click on a method in the sidebar for more information.
+There is one external dependency for this library, [Json.NET](http://www.newtonsoft.com/json). I don't think that a library as maintained as Json.NET is going to have its own PadLeft apocalypse, but it should be noted regardless. I don't think anyone is actually going to utilize this library except my team, but on the off chance that someone is able to utilize it, be aware that you'll have to include Json.NET as well.
+
+Click on a method in the sidebar for more information, or see the list below.  
+
+-[AdjustProtectionClass](https://github.com/jmarkman/abbyy_logic_library/wiki/AdjustProtectionClass)
+-[AdjustYearBuilt](https://github.com/jmarkman/abbyy_logic_library/wiki/AdjustYearBuilt)
+-[ConvertConstrTypeToInteger](https://github.com/jmarkman/abbyy_logic_library/wiki/ConvertConstrTypeToInteger)
+-[GetControlNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetControlNumber)
+-[GetFirstBuildingNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetFirstBuildingNumber)
+-[ParseAddress](https://github.com/jmarkman/abbyy_logic_library/wiki/ParseAddress)
+-[RemoveCountySuffix](https://github.com/jmarkman/abbyy_logic_library/wiki/RemoveCountySuffix)
+-[sumTIV](https://github.com/jmarkman/abbyy_logic_library/wiki/sumTIV)
