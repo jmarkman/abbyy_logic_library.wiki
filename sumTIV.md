@@ -5,6 +5,8 @@
 A little automatic addition goes a long way to saving time.
 
 ```csharp
+using WKFCBusinessRules;
+
 string bldgVal = Context.Field("Building Value").Text;
 string persProp = Context.Field("Business Personal Property").Text;
 string busInc = Context.Field("Business Income").Text;
