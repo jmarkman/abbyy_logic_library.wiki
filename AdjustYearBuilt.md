@@ -5,6 +5,6 @@
 AdjustYearBuilt handles input years that end in dates like "76" and "07" via CultureInfo.Calendar's method.  
 
 ```csharp
-    string twoDigitYear = Context.Text;
-    Context.Text = WKFCLogic.AdjustYearBuilt(twoDigitYear);
+string twoDigitYear = Context.Text;
+Context.Text = WKFCLogic.AdjustYearBuilt(twoDigitYear);
 ```
