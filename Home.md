@@ -6,11 +6,11 @@ There is one external dependency for this library, [Json.NET](http://www.newtons
 
 Click on a method in the sidebar for more information, or see the list below.  
 
--[AdjustProtectionClass](https://github.com/jmarkman/abbyy_logic_library/wiki/AdjustProtectionClass)
--[AdjustYearBuilt](https://github.com/jmarkman/abbyy_logic_library/wiki/AdjustYearBuilt)
--[ConvertConstrTypeToInteger](https://github.com/jmarkman/abbyy_logic_library/wiki/ConvertConstrTypeToInteger)
--[GetControlNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetControlNumber)
--[GetFirstBuildingNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetFirstBuildingNumber)
--[ParseAddress](https://github.com/jmarkman/abbyy_logic_library/wiki/ParseAddress)
--[RemoveCountySuffix](https://github.com/jmarkman/abbyy_logic_library/wiki/RemoveCountySuffix)
--[sumTIV](https://github.com/jmarkman/abbyy_logic_library/wiki/sumTIV)
+- [AdjustProtectionClass](https://github.com/jmarkman/abbyy_logic_library/wiki/AdjustProtectionClass)
+- [AdjustYearBuilt](https://github.com/jmarkman/abbyy_logic_library/wiki/AdjustYearBuilt)
+- [ConvertConstrTypeToInteger](https://github.com/jmarkman/abbyy_logic_library/wiki/ConvertConstrTypeToInteger)
+- [GetControlNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetControlNumber)
+- [GetFirstBuildingNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetFirstBuildingNumber)
+- [ParseAddress](https://github.com/jmarkman/abbyy_logic_library/wiki/ParseAddress)
+- [RemoveCountySuffix](https://github.com/jmarkman/abbyy_logic_library/wiki/RemoveCountySuffix)
+- [sumTIV](https://github.com/jmarkman/abbyy_logic_library/wiki/sumTIV)
