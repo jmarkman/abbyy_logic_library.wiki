@@ -5,6 +5,8 @@
 No matter what, if a county name actually ends in county, it should be removed to conform with how the data entry has worked over the years.
 
 ```csharp
+using WKFCBusinessRules;
+
 string theCounty = Context.Text;
 Context.Text = WKFCLogic.RemoveCountySuffix(theCounty);
 ```  
