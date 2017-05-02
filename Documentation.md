@@ -8,9 +8,10 @@ All of the methods provided are static, and are accessed with WKFCLogic.[method]
 
 AdjustYearBuilt handles input years that end in dates like "76" and "07" via CultureInfo.Calendar's method.  
 
-    string twoDigitYear = Context.Text;
-    Context.Text = WKFCLogic.AdjustYearBuilt(twoDigitYear);
-  
+```csharp
+string twoDigitYear = Context.Text;
+Context.Text = WKFCLogic.AdjustYearBuilt(twoDigitYear);
+```
 
 ## RemoveCountySuffix(string userInputCounty)
 **Parameter**: _userInputCounty_, a string version of the county provided via OCR  
