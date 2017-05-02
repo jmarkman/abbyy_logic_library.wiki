@@ -10,8 +10,11 @@ st2 = Suite/Building number
 city, county, state, and zip are self-explanatory  
 
 ```csharp
+using WKFCBusinessRules;
+
 string address = Context.Text;
 var location = WKFCLogic.ParseAddress(address);
+
 Context.Field("Single Physical Building #").Text = location.singleBldg;
 Context.Field("Street 1").Text = location.st1;
 Context.Field("Street 2").Text = location.st2;
