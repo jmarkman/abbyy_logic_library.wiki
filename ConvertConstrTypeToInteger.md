@@ -10,5 +10,6 @@ using WKFCBusinessRules;
 
 string constrType = Context.Text;
 Context.Text = WKFCLogic.ConvertConstrTypeToInteger(constrType, false); // Using regular ISO conversion
-// Context.Text = WKFCLogic.ConvertConstrTypeToInteger(constrType, true); <--- Using the IMS representation conversion
+// Using the IMS representation conversion
+// Context.Text = WKFCLogic.ConvertConstrTypeToInteger(constrType, true);
 ```
