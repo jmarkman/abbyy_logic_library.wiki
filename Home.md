@@ -11,6 +11,7 @@ Click on a method in the sidebar for more information, or see the list below.
 - [ConvertConstrTypeToInteger](https://github.com/jmarkman/abbyy_logic_library/wiki/ConvertConstrTypeToInteger)
 - [GetControlNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetControlNumber)
 - [GetFirstBuildingNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetFirstBuildingNumber)
+- [GetEntireBuildingNumber](https://github.com/jmarkman/abbyy_logic_library/wiki/GetEntireBuildingNumber)
 - [ParseAddress](https://github.com/jmarkman/abbyy_logic_library/wiki/ParseAddress)
 - [RemoveCountySuffix](https://github.com/jmarkman/abbyy_logic_library/wiki/RemoveCountySuffix)
 - [sumTIV](https://github.com/jmarkman/abbyy_logic_library/wiki/sumTIV)
