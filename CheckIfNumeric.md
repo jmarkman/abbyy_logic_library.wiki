@@ -11,3 +11,4 @@ using WKFCBusinessRules;
 
 Context.Text = WKFCLogic.CheckIfNumeric(Context.Text);
 ```
+If TryParse returns false, the method will return null and allow the verification to proceed uninhibited.
