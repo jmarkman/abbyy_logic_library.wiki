@@ -8,5 +8,11 @@ AdjustYearBuilt handles input years that end in dates like "76" and "07" via [Cu
 using WKFCBusinessRules;
 
 string twoDigitYear = Context.Text;
-Context.Text = WKFCLogic.AdjustYearBuilt(twoDigitYear);
+Context.Text = WKFCLogic.AdjustYearBuilt(twoDigitYear);  
+```  
+The above can also be written similar to:  
+```csharp
+using WKFCBusinessRules;
+
+Context.Text = WKFCLogic.AdjustYearBuilt(Context.Field("Year Built").Text);
 ```
